@@ -143,5 +143,7 @@ Ejemplo:
   }
 }
 
+screenshots
+<img width="1601" height="908" alt="image" src="https://github.com/user-attachments/assets/9f9455b0-7178-4b19-80fe-5c02b4bb8658" />
 
 
